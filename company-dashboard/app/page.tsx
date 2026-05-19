@@ -33,6 +33,7 @@ type Employee = {
   created_at: string;
 };
 
+
 type Project = {
   id: string;
   company_id: string | null;
