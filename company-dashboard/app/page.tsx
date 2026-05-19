@@ -56,17 +56,31 @@ const money = new Intl.NumberFormat('en-IN', {
 });
 
 const emptyCompany = { name: '', industry: '', headquarters: '' };
-const emptyEmployee = {
+const emptyEmployee: {
+  full_name: string;
+  email: string;
+  title: string;
+  salary: string;
+  status: Employee['status'];
+  company_id: string;
+} = {
   full_name: '',
   email: '',
   title: '',
   salary: '',
-  status: 'Active' as const,
+  status: 'Active',
   company_id: '',
 };
-const emptyProject = {
+const emptyProject: {
+  name: string;
+  status: Project['status'];
+  budget: string;
+  due_date: string;
+  company_id: string;
+  owner_employee_id: string;
+} = {
   name: '',
-  status: 'Planning' as const,
+  status: 'Planning',
   budget: '',
   due_date: '',
   company_id: '',
